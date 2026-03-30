@@ -1,0 +1,31 @@
+{
+  "name": "hypeauditor-scraper",
+  "version": "1.0.0",
+  "description": "Production-ready Instagram influencer pricing scraper for HypeAuditor",
+  "main": "dist/hypeauditor-scraper.js",
+  "types": "dist/hypeauditor-scraper.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node test/hypeauditor-sequential-test.js",
+    "test:quick": "node test/quick-test.js",
+    "dev": "ts-node src/hypeauditor-scraper.ts"
+  },
+  "keywords": [
+    "hypeauditor",
+    "scraper",
+    "instagram",
+    "influencer",
+    "pricing",
+    "puppeteer"
+  ],
+  "author": "EMPLIFIVE",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
